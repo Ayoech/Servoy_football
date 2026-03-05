@@ -8,19 +8,19 @@
     "extendsID":"C5153B22-F8DD-44E0-AB34-8208DDC3CF10",
     "items":[
         {
-            "cssPosition":"20,-1,-1,12,80,30",
+            "cssPosition":"15,-1,-1,349,120,31",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
-                    "height":"30",
-                    "left":"12",
+                    "height":"31",
+                    "left":"349",
                     "right":"-1",
-                    "top":"20",
-                    "width":"80"
+                    "top":"15",
+                    "width":"120"
                 },
                 "onActionMethodID":"09516097-56D6-41E0-A9E1-05572EA47ADE",
                 "styleClass":"btn btn-success",
-                "text":"+ Add"
+                "text":"+ Add Player"
             },
             "name":"button_8",
             "styleClass":"btn btn-success",
@@ -29,16 +29,16 @@
             "uuid":"0D2854DB-202B-4910-8B93-C3D69BDF44A5"
         },
         {
-            "cssPosition":"54,-1,-1,525,395,483",
+            "cssPosition":"55,-1,-1,503,502,551",
             "json":{
                 "containedForm":"1D29B49E-8ED0-4C46-9D5B-D14A9827A04B",
                 "cssPosition":{
                     "bottom":"-1",
-                    "height":"483",
-                    "left":"525",
+                    "height":"551",
+                    "left":"503",
                     "right":"-1",
-                    "top":"54",
-                    "width":"395"
+                    "top":"55",
+                    "width":"502"
                 },
                 "relationName":"players_to_evaluations"
             },
@@ -48,7 +48,27 @@
             "uuid":"8750357F-7CB7-4F16-A2B7-BD4852E830EE"
         },
         {
-            "cssPosition":"66,-1,0,12,450,304",
+            "cssPosition":"15,-1,-1,15,326,32",
+            "json":{
+                "cssPosition":{
+                    "bottom":"-1",
+                    "height":"32",
+                    "left":"15",
+                    "right":"-1",
+                    "top":"15",
+                    "width":"326"
+                },
+                "dataProvider":"scopes.GlobalVariables.searchText",
+                "onAction":"0B02A328-6DB6-4016-B951-305286E25264",
+                "placeholderText":"Enter Player Name"
+            },
+            "name":"inputgroup_1",
+            "typeName":"bootstrapextracomponents-input-group",
+            "typeid":47,
+            "uuid":"C02991F9-D1A7-4BE3-99F3-957E739C7B07"
+        },
+        {
+            "cssPosition":"57,-1,8,13,458,547",
             "json":{
                 "columns":[
                     {
@@ -75,12 +95,12 @@
                     }
                 ],
                 "cssPosition":{
-                    "bottom":"0",
-                    "height":"304",
-                    "left":"12",
+                    "bottom":"8",
+                    "height":"547",
+                    "left":"13",
                     "right":"-1",
-                    "top":"66",
-                    "width":"450"
+                    "top":"57",
+                    "width":"458"
                 },
                 "onCellClick":"6ADE51C7-6793-42A2-8C9C-DB420BFCF19A",
                 "onHeaderClick":null
@@ -91,7 +111,7 @@
             "uuid":"CD947A5B-FF45-4FBF-9A86-F1BA91427407"
         },
         {
-            "height":480,
+            "height":612,
             "partType":5,
             "typeid":19,
             "uuid":"F330A3E0-B2C6-433A-BC32-823DF2104636"
@@ -100,7 +120,7 @@
     "name":"players",
     "navigatorID":"-1",
     "showInMenu":true,
-    "size":"729,480",
+    "size":"1010,480",
     "typeid":3,
     "uuid":"54D27677-92A1-4F5E-8B90-C8071EEFCEF5"
 }

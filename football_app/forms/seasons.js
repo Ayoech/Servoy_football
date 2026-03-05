@@ -12,7 +12,7 @@
 function onAction1(event) {
 	// TODO Auto-generated method stub
 	var win = application.createWindow('myWin', JSWindow.MODAL_DIALOG);
-    win.title = 'Add Season';
+    win.title = 'Add_Season';
     win.setSize(300, 220);
     win.setLocation(600,90);
     //var rec = databaseManager.getFoundSet('db:/football_app/seasons');
@@ -76,7 +76,26 @@ function onCellEditingStopped(foundsetindex, columnindex, oldvalue, newvalue, ev
 	
 	}
 	
-	
-
 }
+
+/**
+ * @AllowToRunInFind
+ * 
+ * TODO generated, please specify type and doc for the params
+ * @param event
+ *
+ * @properties={typeid:24,uuid:"9003D8C3-7B12-4930-9FAD-3E0B556309A6"}
+ */
+function onSearch(event) {
+	// TODO Auto-generated method stub
+	application.output('searching for: ' + searchText);
+	if (searchText && foundset.find()) {
+		foundset.seasons.name = '%' + searchText + '%';
+		foundset.search();
+
+	} else {
+		foundset.loadAllRecords();
+	}
+}
+
  

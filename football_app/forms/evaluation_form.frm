@@ -1,21 +1,27 @@
 {
     "customProperties":{
         "formComponent":false,
+        "methods":{
+            "onHideMethodID":{
+                "arguments":null,
+                "parameters":null
+            }
+        },
         "useCssPosition":true
     },
     "dataSource":"db:/football/evaluations",
     "encapsulation":108,
-    "extendsID":"C5153B22-F8DD-44E0-AB34-8208DDC3CF10",
+    "extendsID":"A529083B-74F9-4C63-B6FB-49F7A8C447E6",
     "items":[
         {
-            "cssPosition":"135,-1,-1,18,140,30",
+            "cssPosition":"136,-1,-1,31,140,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"18",
+                    "left":"31",
                     "right":"-1",
-                    "top":"135",
+                    "top":"136",
                     "width":"140"
                 },
                 "dataProviderID":"skill"
@@ -26,19 +32,18 @@
             "uuid":"0927AD89-9887-4D0D-9942-98BCF1225E0E"
         },
         {
-            "cssPosition":"70,-1,-1,190,140,30",
+            "cssPosition":"71,-1,-1,203,140,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"190",
+                    "left":"203",
                     "right":"-1",
-                    "top":"70",
+                    "top":"71",
                     "width":"140"
                 },
                 "dataProviderID":"season_id",
-                "showAs":"text",
-                "valuelistID":"8B4EB073-FF14-4B97-AA86-60F3C5596C0E"
+                "valuelistID":"4A03A630-F157-424B-A6B2-EDCA16187467"
             },
             "name":"typeahead_11",
             "typeName":"bootstrapcomponents-typeahead",
@@ -46,17 +51,17 @@
             "uuid":"1A3E3834-377C-4D14-82A3-1C7B4FAB5446"
         },
         {
-            "cssPosition":"220,-1,-1,135,80,30",
+            "cssPosition":"198,-1,-1,122,123,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"135",
+                    "left":"122",
                     "right":"-1",
-                    "top":"220",
-                    "width":"80"
+                    "top":"198",
+                    "width":"123"
                 },
-                "onActionMethodID":"267D490A-C50E-412D-81DF-39BBAFE49743",
+                "onActionMethodID":"24B2ADFD-0295-4308-97F5-85C2FDAAF53A",
                 "styleClass":"btn btn-primary",
                 "text":"Save"
             },
@@ -67,14 +72,14 @@
             "uuid":"2A669B10-09BE-40F3-BFE6-D9DD0B308B95"
         },
         {
-            "cssPosition":"99,-1,-1,18,80,30",
+            "cssPosition":"100,-1,-1,31,80,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"18",
+                    "left":"31",
                     "right":"-1",
-                    "top":"99",
+                    "top":"100",
                     "width":"80"
                 },
                 "text":"Skill"
@@ -85,14 +90,14 @@
             "uuid":"4A2AE48B-6336-4913-8D36-335EBA8A4B7C"
         },
         {
-            "cssPosition":"104,-1,-1,190,80,30",
+            "cssPosition":"105,-1,-1,203,80,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"190",
+                    "left":"203",
                     "right":"-1",
-                    "top":"104",
+                    "top":"105",
                     "width":"80"
                 },
                 "text":"Notes"
@@ -109,14 +114,14 @@
             "uuid":"7BDD46B9-5E42-405F-BAE6-A920F6612666"
         },
         {
-            "cssPosition":"135,-1,-1,190,140,46",
+            "cssPosition":"136,-1,-1,203,140,31",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
-                    "height":"46",
-                    "left":"190",
+                    "height":"31",
+                    "left":"203",
                     "right":"-1",
-                    "top":"135",
+                    "top":"136",
                     "width":"140"
                 },
                 "dataProviderID":"notes"
@@ -127,14 +132,14 @@
             "uuid":"9452E25C-79E9-4333-8F6E-13B229F90822"
         },
         {
-            "cssPosition":"70,-1,-1,18,140,30",
+            "cssPosition":"71,-1,-1,31,140,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"18",
+                    "left":"31",
                     "right":"-1",
-                    "top":"70",
+                    "top":"71",
                     "width":"140"
                 },
                 "dataProviderID":"player_id",
@@ -146,14 +151,14 @@
             "uuid":"D5AC7A4A-3507-419A-9D33-782DA72496D9"
         },
         {
-            "cssPosition":"40,-1,-1,190,80,30",
+            "cssPosition":"41,-1,-1,203,80,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"190",
+                    "left":"203",
                     "right":"-1",
-                    "top":"40",
+                    "top":"41",
                     "width":"80"
                 },
                 "text":"Season"
@@ -164,14 +169,14 @@
             "uuid":"EAB739AB-7284-4C9B-AE7D-1E0457999887"
         },
         {
-            "cssPosition":"40,-1,-1,18,80,30",
+            "cssPosition":"41,-1,-1,31,80,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"18",
+                    "left":"31",
                     "right":"-1",
-                    "top":"40",
+                    "top":"41",
                     "width":"80"
                 },
                 "text":"Name"
@@ -184,6 +189,7 @@
     ],
     "name":"evaluation_form",
     "navigatorID":"-1",
+    "onHideMethodID":"208582F0-5A0A-420F-BC79-1BAF7DCFB61C",
     "showInMenu":true,
     "typeid":3,
     "uuid":"9BC5FAD9-4E62-4A49-A41C-5C629F1DBFFE"

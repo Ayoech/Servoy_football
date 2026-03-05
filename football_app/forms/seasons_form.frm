@@ -5,17 +5,17 @@
     },
     "dataSource":"db:/football/seasons",
     "encapsulation":108,
-    "extendsID":"C5153B22-F8DD-44E0-AB34-8208DDC3CF10",
+    "extendsID":"A529083B-74F9-4C63-B6FB-49F7A8C447E6",
     "items":[
         {
-            "cssPosition":"80,-1,-1,80,80,30",
+            "cssPosition":"88,-1,-1,52,80,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"80",
+                    "left":"52",
                     "right":"-1",
-                    "top":"80",
+                    "top":"88",
                     "width":"80"
                 },
                 "text":"Year"
@@ -26,14 +26,14 @@
             "uuid":"0A169A38-D559-468F-ABB0-4074BA612328"
         },
         {
-            "cssPosition":"50,-1,-1,80,140,30",
+            "cssPosition":"32,-1,-1,136,140,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"80",
+                    "left":"136",
                     "right":"-1",
-                    "top":"50",
+                    "top":"32",
                     "width":"140"
                 },
                 "dataProviderID":"name"
@@ -50,14 +50,14 @@
             "uuid":"6A62A421-2DAB-4739-89DE-C4E6ED00AFDE"
         },
         {
-            "cssPosition":"25,-1,-1,80,80,30",
+            "cssPosition":"33,-1,-1,52,80,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"80",
+                    "left":"52",
                     "right":"-1",
-                    "top":"25",
+                    "top":"33",
                     "width":"80"
                 },
                 "text":"Name"
@@ -68,17 +68,17 @@
             "uuid":"772B0CE3-CD1D-46C0-B86C-8862D276F66E"
         },
         {
-            "cssPosition":"174,-1,-1,104,80,30",
+            "cssPosition":"154,-1,-1,111,88,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"104",
+                    "left":"111",
                     "right":"-1",
-                    "top":"174",
-                    "width":"80"
+                    "top":"154",
+                    "width":"88"
                 },
-                "onActionMethodID":"39CE916B-34E9-4F1A-873F-D7E2EB03AB31",
+                "onActionMethodID":"63CB84B2-E608-462E-8AC3-33B7A4F2B98B",
                 "styleClass":"btn btn-primary",
                 "text":"Save"
             },
@@ -89,14 +89,14 @@
             "uuid":"92A62FFC-E7FC-4688-B0E8-0CF11F76EBC3"
         },
         {
-            "cssPosition":"110,-1,-1,80,140,30",
+            "cssPosition":"89,-1,-1,136,140,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"80",
+                    "left":"136",
                     "right":"-1",
-                    "top":"110",
+                    "top":"89",
                     "width":"140"
                 },
                 "dataProviderID":"year"

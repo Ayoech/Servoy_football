@@ -3,9 +3,9 @@
         "formComponent":false
     },
     "encapsulation":108,
-    "name":"baseForm",
+    "name":"baseForm_Add",
     "navigatorID":"-1",
     "showInMenu":true,
     "typeid":3,
-    "uuid":"C5153B22-F8DD-44E0-AB34-8208DDC3CF10"
+    "uuid":"A529083B-74F9-4C63-B6FB-49F7A8C447E6"
 }

@@ -1,0 +1,12 @@
+{
+    "customProperties":{
+        "formComponent":false
+    },
+    "encapsulation":108,
+    "extendsID":"C5153B22-F8DD-44E0-AB34-8208DDC3CF10",
+    "name":"baseForm_list",
+    "navigatorID":"-1",
+    "showInMenu":true,
+    "typeid":3,
+    "uuid":"149A5F45-B2E9-4A6D-852D-E170B36167D0"
+}

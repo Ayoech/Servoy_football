@@ -8,7 +8,6 @@
  * @properties={typeid:24,uuid:"D50E071F-4050-4340-9D5A-DEA6B97240F5"}
  */
 function onMenuItemSelected(menuItem, event) {
-	// TODO Auto-generated method stub
    switch (menuItem) {
    case 'players':
         elements.fc_content.containedForm = forms.players;
@@ -24,6 +23,6 @@ function onMenuItemSelected(menuItem, event) {
 	   break;
 
     default:
-        elements.fc_content.containedForm = forms.teams;  // Default to homeForm
+        elements.fc_content.containedForm = forms.teams;  
 }
 }

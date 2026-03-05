@@ -82,7 +82,7 @@
             "uuid":"FD41F2F3-F98D-490F-B8A0-AC19967ED98D"
         }
     ],
-    "name":"main",
+    "name":"baseForm_main",
     "navigatorID":"-1",
     "showInMenu":true,
     "size":"671,480",

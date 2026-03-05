@@ -1,11 +1,4 @@
 /**
- * @type {String}
- *
- * @properties={typeid:35,uuid:"0181345A-6CD7-40D7-B1B7-A122B8536B62"}
- */
-var searchText = null;
-
-/**
  * Fired when the button is clicked.
  *
  * @param {JSEvent} event
@@ -24,68 +17,39 @@ function onClick(event) {
 
 }
 
-/**
- * Called when the mouse is clicked on a row/cell (foundset and column indexes are given).
- * The foundsetindex is always -1 when there are grouped rows.
- * If you use enabled=false on a column, make sure to test in the handler for columnindex so you only execute the code for that column IF the columnindex is for that column.
- *
- * @param {Number} foundsetindex
- * @param {Number} columnindex
- * @param {JSRecord} record
- * @param {JSEvent} [event]
- * @param {String} [dataTarget]
- *
- * @properties={typeid:24,uuid:"6AD35E0C-D49D-4E15-B553-CD9ED81473F9"}
- */
-function onTrashIconClick(foundsetindex, columnindex, record, event, dataTarget) {
-	// TODO Auto-generated method stub
-	if (columnindex == 4) {
-		var answer = scopes.dialog.deleteRecord();
-		if (answer) {
-            foundset.deleteRecord();
-            databaseManager.saveData();
-        }
-     
-	}
 
+/**
+ * OVERRIDE: Tell the base form that the trash icon is in column 4 for this specific grid.
+ * @returns {Number}
+ *
+ * @properties={typeid:24,uuid:"9CDADB07-AA64-4FA9-ABC0-B47A813BA91A"}
+ */
+function getTrashColumnIndex() {
+	return 4;
 }
 
 /**
- * @param {JSEvent} event
+ * OVERRIDE: Specific cell validation for evaluations
+ * @returns {Boolean}
+ * 
+ * TODO generated, please specify type and doc for the params
+ * @param columnindex
+ * @param newvalue
  *
- * @properties={typeid:24,uuid:"1943C215-0B04-4EA1-A88E-536D0BE67010"}
- * @AllowToRunInFind
+ * @properties={typeid:24,uuid:"C16727F4-71D5-48B8-B552-E919BB393549"}
  */
-function onAction(event) {
-	// TODO Auto-generated method stub
-	application.output('searching for: ' + searchText);
-	if (searchText && foundset.find()) {
-		foundset.evaluation_player.name = '%' + searchText + '%';
-		foundset.search();
-
-	} else {
-		foundset.loadAllRecords();
-	}
-}
-
-/**
- * Called when cell editing stopped.
- *
- * @param {Number} foundsetindex
- * @param {Number} [columnindex]
- * @param [oldvalue]
- * @param [newvalue]
- * @param {JSEvent} [event]
- * @param {JSRecord} [record]
- *
- * @properties={typeid:24,uuid:"72A0760D-56AF-49D9-80CC-DA341797C65C"}
- */
-function onCellEditingStopped(foundsetindex, columnindex, oldvalue, newvalue, event, record) {
-	// TODO Auto-generated method stub
-	application.output(newvalue);
-	if (newvalue > 100) {
+function validateCell(columnindex, newvalue) {
+	// Let's assume the "Skill" column is column index 2
+	if (columnindex == 2 && newvalue > 100) {
 		plugins.dialogs.showErrorDialog('Validation error', 'Skill cannot be greater than 100', 'OK');
-		foundset.revertEditedRecords();
+		return false; // Tell the base form to revert!
 	}
-
+	
+	// Let's assume the "Notes" column is index 3
+	if (columnindex == 3 && newvalue == null) {
+        plugins.dialogs.showErrorDialog('Validation error', 'Notes cannot be empty', 'OK');
+		return false; 
+    }
+	
+	return true; // Everything is good
 }

@@ -18,19 +18,19 @@
     "extendsID":"C5153B22-F8DD-44E0-AB34-8208DDC3CF10",
     "items":[
         {
-            "cssPosition":"286,-1,-1,38,70,28",
+            "cssPosition":"288,-1,-1,523,114,31",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
-                    "height":"28",
-                    "left":"38",
+                    "height":"31",
+                    "left":"523",
                     "right":"-1",
-                    "top":"286",
-                    "width":"70"
+                    "top":"288",
+                    "width":"114"
                 },
                 "onActionMethodID":"97C95D2C-9D29-4CE4-B27E-1144E0268EE8",
                 "styleClass":"btn btn-success",
-                "text":"+ Add"
+                "text":"+ Add Team"
             },
             "name":"button_1",
             "styleClass":"btn btn-success",
@@ -39,15 +39,15 @@
             "uuid":"28C31261-F6BF-4185-8C11-CFFB5655C967"
         },
         {
-            "cssPosition":"330,-1,-1,676,268,147",
+            "cssPosition":"288,-1,-1,648,404,314",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
-                    "height":"147",
-                    "left":"676",
+                    "height":"314",
+                    "left":"648",
                     "right":"-1",
-                    "top":"330",
-                    "width":"268"
+                    "top":"288",
+                    "width":"404"
                 },
                 "onChartDrawn":null,
                 "onClick":null
@@ -58,21 +58,21 @@
             "uuid":"2AD2C18D-B21E-47FC-8055-75E6584E5A24"
         },
         {
-            "height":480,
+            "height":619,
             "partType":5,
             "typeid":19,
             "uuid":"46936D23-F6EE-4340-BFB7-8CCC74C137D1"
         },
         {
-            "cssPosition":"29,-1,-1,0,990,250",
+            "cssPosition":"19,-1,-1,25,995,250",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"250",
-                    "left":"0",
+                    "left":"25",
                     "right":"-1",
-                    "top":"29",
-                    "width":"990"
+                    "top":"19",
+                    "width":"995"
                 },
                 "datasets":[
                     {
@@ -108,7 +108,7 @@
             "uuid":"6378EE78-B1A1-45E4-8F86-88D4175BC9BB"
         },
         {
-            "cssPosition":"319,-1,-1,33,607,181",
+            "cssPosition":"328,-1,-1,33,607,276",
             "customProperties":{
                 
             },
@@ -145,10 +145,10 @@
                 ],
                 "cssPosition":{
                     "bottom":"-1",
-                    "height":"181",
+                    "height":"276",
                     "left":"33",
                     "right":"-1",
-                    "top":"319",
+                    "top":"328",
                     "width":"607"
                 },
                 "onCellClick":"6ADE51C7-6793-42A2-8C9C-DB420BFCF19A",
@@ -158,6 +158,26 @@
             "typeName":"servoyextra-table",
             "typeid":47,
             "uuid":"822DE859-8920-4F1C-809F-B2A91AA7428B"
+        },
+        {
+            "cssPosition":"288,-1,-1,34,480,32",
+            "json":{
+                "cssPosition":{
+                    "bottom":"-1",
+                    "height":"32",
+                    "left":"34",
+                    "right":"-1",
+                    "top":"288",
+                    "width":"480"
+                },
+                "dataProvider":"scopes.GlobalVariables.searchText",
+                "onAction":null,
+                "placeholderText":"Enter Team name"
+            },
+            "name":"inputgroup_1",
+            "typeName":"bootstrapextracomponents-input-group",
+            "typeid":47,
+            "uuid":"A1530260-99D6-4DB4-9200-231229560E57"
         }
     ],
     "name":"teams",
@@ -165,6 +185,7 @@
     "onLoadMethodID":"D3CB166E-F15A-4700-BB26-FE6A6A1EDC45",
     "onShowMethodID":"-1",
     "showInMenu":true,
+    "size":"993,619",
     "styleClass":"body",
     "typeid":3,
     "uuid":"B739DEE3-75AB-452E-BFB3-9607F7031DDC"

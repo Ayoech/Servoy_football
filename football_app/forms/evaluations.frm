@@ -14,7 +14,7 @@
     "extendsID":"C5153B22-F8DD-44E0-AB34-8208DDC3CF10",
     "items":[
         {
-            "cssPosition":"120,-1,-1,60,850,279",
+            "cssPosition":"118,-1,-1,32,977,279",
             "json":{
                 "columns":[
                     {
@@ -71,13 +71,13 @@
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"279",
-                    "left":"60",
+                    "left":"32",
                     "right":"-1",
-                    "top":"120",
-                    "width":"850"
+                    "top":"118",
+                    "width":"977"
                 },
-                "onCellClick":"6AD35E0C-D49D-4E15-B553-CD9ED81473F9",
-                "onCellEditingStopped":"72A0760D-56AF-49D9-80CC-DA341797C65C"
+                "onCellClick":"A7BE817C-412B-4B68-9492-0EC6E034FF08",
+                "onCellEditingStopped":"64C74F5F-5CF0-4EE8-8984-A9DD55F80AC6"
             },
             "name":"datagrid_1",
             "typeName":"aggrid-groupingtable",
@@ -85,18 +85,18 @@
             "uuid":"C6587E04-39BD-44BB-A2C8-70520DF89C65"
         },
         {
-            "cssPosition":"7,-1,-1,310,300,40",
+            "cssPosition":"65,-1,-1,34,838,33",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
-                    "height":"40",
-                    "left":"310",
+                    "height":"33",
+                    "left":"34",
                     "right":"-1",
-                    "top":"7",
-                    "width":"300"
+                    "top":"65",
+                    "width":"838"
                 },
-                "dataProvider":"searchText",
-                "onAction":"1943C215-0B04-4EA1-A88E-536D0BE67010",
+                "dataProvider":"scopes.GlobalVariables.searchText",
+                "onAction":null,
                 "placeholderText":"Search"
             },
             "name":"inputgroup_2",
@@ -105,19 +105,19 @@
             "uuid":"C735414A-EF5F-4C9B-9769-C92C779694AF"
         },
         {
-            "cssPosition":"60,-1,-1,68,64,30",
+            "cssPosition":"66,-1,-1,883,122,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"68",
+                    "left":"883",
                     "right":"-1",
-                    "top":"60",
-                    "width":"64"
+                    "top":"66",
+                    "width":"122"
                 },
                 "onActionMethodID":"249F55EC-2747-49A8-A084-230806A8DE34",
                 "styleClass":"btn btn-success",
-                "text":"+ Add"
+                "text":"+ Add Player"
             },
             "name":"button_7",
             "styleClass":"btn btn-success",
@@ -136,6 +136,7 @@
     "navigatorID":"-1",
     "onShowMethodID":"-1",
     "showInMenu":true,
+    "size":"1030,480",
     "typeid":3,
     "uuid":"1C1D59A8-3F22-4DF7-B901-6A87ADB9D55F"
 }

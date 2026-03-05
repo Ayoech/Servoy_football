@@ -5,6 +5,7 @@
     },
     "dataSource":"db:/football/evaluations",
     "encapsulation":108,
+    "extendsID":"149A5F45-B2E9-4A6D-852D-E170B36167D0",
     "items":[
         {
             "height":483,
@@ -13,15 +14,15 @@
             "uuid":"11C0F135-E169-41AE-962C-76C5705E0947"
         },
         {
-            "cssPosition":"2,-1,-1,10,358,194",
+            "cssPosition":"6,-1,-1,11,484,278",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
-                    "height":"194",
-                    "left":"10",
+                    "height":"278",
+                    "left":"11",
                     "right":"-1",
-                    "top":"2",
-                    "width":"358"
+                    "top":"6",
+                    "width":"484"
                 },
                 "foundset":{
                     "dataproviders":{
@@ -50,7 +51,7 @@
             "uuid":"1F595BCA-C2FF-4678-B706-E4FCC1899E66"
         },
         {
-            "cssPosition":"210,-1,-1,7,364,266",
+            "cssPosition":"297,-1,-1,18,478,249",
             "json":{
                 "columns":[
                     {
@@ -77,11 +78,11 @@
                 ],
                 "cssPosition":{
                     "bottom":"-1",
-                    "height":"266",
-                    "left":"7",
+                    "height":"249",
+                    "left":"18",
                     "right":"-1",
-                    "top":"210",
-                    "width":"364"
+                    "top":"297",
+                    "width":"478"
                 }
             },
             "name":"table_5",
@@ -93,7 +94,7 @@
     "name":"evaluation_table",
     "navigatorID":"-1",
     "showInMenu":true,
-    "size":"376,483",
+    "size":"419,483",
     "typeid":3,
     "uuid":"1D29B49E-8ED0-4C46-9D5B-D14A9827A04B"
 }

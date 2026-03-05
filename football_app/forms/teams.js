@@ -121,7 +121,7 @@ function onAction1(event) {
 	// TODO Auto-generated method stub
 	var win = application.createWindow('myWin', JSWindow.MODAL_DIALOG);
     win.title = 'Add Team';
-    win.setSize(300, 280);
+    win.setSize(400, 280);
     win.setLocation(600,90)
     win.show(forms.teams_form);
 }

@@ -1,20 +1,27 @@
 {
     "customProperties":{
         "formComponent":false,
+        "methods":{
+            "onHideMethodID":{
+                "arguments":null,
+                "parameters":null
+            }
+        },
         "useCssPosition":true
     },
     "dataSource":"db:/football/players",
     "encapsulation":108,
+    "extendsID":"A529083B-74F9-4C63-B6FB-49F7A8C447E6",
     "items":[
         {
-            "cssPosition":"70,-1,-1,80,80,30",
+            "cssPosition":"72,-1,-1,24,80,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"80",
+                    "left":"24",
                     "right":"-1",
-                    "top":"70",
+                    "top":"72",
                     "width":"80"
                 },
                 "text":"Team"
@@ -25,14 +32,14 @@
             "uuid":"2334DC4A-0941-4353-8A01-77072E516DAA"
         },
         {
-            "cssPosition":"20,-1,-1,80,80,30",
+            "cssPosition":"22,-1,-1,24,80,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"80",
+                    "left":"24",
                     "right":"-1",
-                    "top":"20",
+                    "top":"22",
                     "width":"80"
                 },
                 "text":"Name"
@@ -43,15 +50,15 @@
             "uuid":"2730FDC8-CAD5-40D5-A02E-0F6251D9CC58"
         },
         {
-            "cssPosition":"102,-1,-1,80,140,30",
+            "cssPosition":"74,-1,-1,118,146,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"80",
+                    "left":"118",
                     "right":"-1",
-                    "top":"102",
-                    "width":"140"
+                    "top":"74",
+                    "width":"146"
                 },
                 "dataProviderID":"team_id",
                 "valuelistID":"A0C3C734-7AE6-4A92-9620-7B29FE20140C"
@@ -68,14 +75,14 @@
             "uuid":"6831837D-33E0-4611-8E30-9C502568BBD4"
         },
         {
-            "cssPosition":"130,-1,-1,80,80,30",
+            "cssPosition":"132,-1,-1,24,80,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"80",
+                    "left":"24",
                     "right":"-1",
-                    "top":"130",
+                    "top":"132",
                     "width":"80"
                 },
                 "text":"Birth Date"
@@ -86,15 +93,15 @@
             "uuid":"9D13949D-1FD8-44E8-930A-E1335BD61C8F"
         },
         {
-            "cssPosition":"45,-1,-1,80,140,30",
+            "cssPosition":"21,-1,-1,119,143,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"80",
+                    "left":"119",
                     "right":"-1",
-                    "top":"45",
-                    "width":"140"
+                    "top":"21",
+                    "width":"143"
                 },
                 "dataProviderID":"name"
             },
@@ -104,15 +111,15 @@
             "uuid":"9F9B76E2-F9E2-4ED3-866F-A4B9DDC900B2"
         },
         {
-            "cssPosition":"160,-1,-1,80,140,30",
+            "cssPosition":"132,-1,-1,118,148,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"80",
+                    "left":"118",
                     "right":"-1",
-                    "top":"160",
-                    "width":"140"
+                    "top":"132",
+                    "width":"148"
                 },
                 "dataProviderID":"birth_date"
             },
@@ -122,17 +129,17 @@
             "uuid":"BC4256DB-67BD-4387-BBD3-0E9057EDF0EA"
         },
         {
-            "cssPosition":"223,-1,-1,110,80,30",
+            "cssPosition":"187,-1,-1,148,109,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"110",
+                    "left":"148",
                     "right":"-1",
-                    "top":"223",
-                    "width":"80"
+                    "top":"187",
+                    "width":"109"
                 },
-                "onActionMethodID":"222934C2-8796-4194-9371-92CD2939C6F2",
+                "onActionMethodID":"63CB84B2-E608-462E-8AC3-33B7A4F2B98B",
                 "styleClass":"btn btn-primary",
                 "text":"Save"
             },
@@ -145,7 +152,9 @@
     ],
     "name":"player_form",
     "navigatorID":"-1",
+    "onHideMethodID":"208582F0-5A0A-420F-BC79-1BAF7DCFB61C",
     "showInMenu":true,
+    "size":"640,480",
     "typeid":3,
     "uuid":"43657094-D41C-44D3-9E96-00C4509D677B"
 }

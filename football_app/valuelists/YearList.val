@@ -1,0 +1,17 @@
+{
+    "addEmptyValue":1,
+    "customProperties":{
+        "lazyLoading":false
+    },
+    "dataProviderID1":"season_uuid",
+    "dataProviderID2":"name",
+    "dataSource":"db:/football/seasons",
+    "displayValueType":12,
+    "name":"YearList",
+    "realValueType":12,
+    "returnDataProviders":1,
+    "showDataProviders":2,
+    "typeid":34,
+    "uuid":"4A03A630-F157-424B-A6B2-EDCA16187467",
+    "valueListType":1
+}

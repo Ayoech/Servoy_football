@@ -8,7 +8,27 @@
     "extendsID":"C5153B22-F8DD-44E0-AB34-8208DDC3CF10",
     "items":[
         {
-            "cssPosition":"181,-1,-1,250,500,167",
+            "cssPosition":"39,-1,-1,43,768,32",
+            "json":{
+                "cssPosition":{
+                    "bottom":"-1",
+                    "height":"32",
+                    "left":"43",
+                    "right":"-1",
+                    "top":"39",
+                    "width":"768"
+                },
+                "dataProvider":"scopes.GlobalVariables.searchText",
+                "onAction":"0B02A328-6DB6-4016-B951-305286E25264",
+                "placeholderText":"Enter Season Name"
+            },
+            "name":"inputgroup_1",
+            "typeName":"bootstrapextracomponents-input-group",
+            "typeid":47,
+            "uuid":"2A77C338-B87E-4637-9111-6FFE3510FF66"
+        },
+        {
+            "cssPosition":"79,-1,-1,42,922,167",
             "json":{
                 "columns":[
                     {
@@ -39,10 +59,10 @@
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"167",
-                    "left":"250",
+                    "left":"42",
                     "right":"-1",
-                    "top":"181",
-                    "width":"500"
+                    "top":"79",
+                    "width":"922"
                 },
                 "onCellClick":"F1DA471D-C190-444B-9A64-3CBF7E9BC125",
                 "onCellEditingStopped":"57ED592A-71BF-4B2A-B55A-85EEABF5C604"
@@ -59,19 +79,19 @@
             "uuid":"CE25F8CF-CDBF-4DCB-ACF9-EA86EF453115"
         },
         {
-            "cssPosition":"100,-1,-1,249,64,30",
+            "cssPosition":"40,-1,-1,819,141,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"249",
+                    "left":"819",
                     "right":"-1",
-                    "top":"100",
-                    "width":"64"
+                    "top":"40",
+                    "width":"141"
                 },
                 "onActionMethodID":"8213138E-5090-4D6E-8542-53241CEEC2F7",
                 "styleClass":"btn btn-success",
-                "text":"+ Add"
+                "text":"+ Add season"
             },
             "name":"button_7",
             "styleClass":"btn btn-success",
@@ -83,6 +103,7 @@
     "name":"seasons",
     "navigatorID":"-1",
     "showInMenu":true,
+    "size":"971,480",
     "typeid":3,
     "uuid":"99AC2AC8-9981-4CEE-867F-F15BFBB42797"
 }

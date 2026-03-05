@@ -1,22 +1,28 @@
 {
     "customProperties":{
         "formComponent":false,
+        "methods":{
+            "onHideMethodID":{
+                "arguments":null,
+                "parameters":null
+            }
+        },
         "useCssPosition":true
     },
     "dataSource":"db:/football/teams",
     "encapsulation":108,
-    "extendsID":"C5153B22-F8DD-44E0-AB34-8208DDC3CF10",
+    "extendsID":"A529083B-74F9-4C63-B6FB-49F7A8C447E6",
     "items":[
         {
-            "cssPosition":"70,-1,-1,52,80,30",
+            "cssPosition":"101,-1,-1,66,101,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"52",
+                    "left":"66",
                     "right":"-1",
-                    "top":"70",
-                    "width":"80"
+                    "top":"101",
+                    "width":"101"
                 },
                 "text":"Country"
             },
@@ -26,15 +32,15 @@
             "uuid":"339254CB-9A60-41C1-9B8E-7236B9728509"
         },
         {
-            "cssPosition":"130,-1,-1,52,80,30",
+            "cssPosition":"161,-1,-1,68,101,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"52",
+                    "left":"68",
                     "right":"-1",
-                    "top":"130",
-                    "width":"80"
+                    "top":"161",
+                    "width":"101"
                 },
                 "text":"Rating"
             },
@@ -44,15 +50,15 @@
             "uuid":"7AE02134-DC1B-472E-BEAE-3AE01EBB87CB"
         },
         {
-            "cssPosition":"45,-1,-1,60,140,30",
+            "cssPosition":"42,-1,-1,152,201,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"60",
+                    "left":"152",
                     "right":"-1",
-                    "top":"45",
-                    "width":"140"
+                    "top":"42",
+                    "width":"201"
                 },
                 "dataProviderID":"team_name"
             },
@@ -62,17 +68,17 @@
             "uuid":"8235CA5F-6177-4019-85A9-448FEFFA2A93"
         },
         {
-            "cssPosition":"220,-1,-1,90,80,30",
+            "cssPosition":"228,-1,-1,232,110,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"90",
+                    "left":"232",
                     "right":"-1",
-                    "top":"220",
-                    "width":"80"
+                    "top":"228",
+                    "width":"110"
                 },
-                "onActionMethodID":"267D490A-C50E-412D-81DF-39BBAFE49743",
+                "onActionMethodID":"63CB84B2-E608-462E-8AC3-33B7A4F2B98B",
                 "styleClass":"btn btn-primary",
                 "text":"Save"
             },
@@ -83,15 +89,15 @@
             "uuid":"87E21F02-7FAD-4ADC-8866-D3A21EFF3333"
         },
         {
-            "cssPosition":"160,-1,-1,61,140,30",
+            "cssPosition":"161,-1,-1,151,203,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"61",
+                    "left":"151",
                     "right":"-1",
-                    "top":"160",
-                    "width":"140"
+                    "top":"161",
+                    "width":"203"
                 },
                 "dataProviderID":"rank"
             },
@@ -101,15 +107,15 @@
             "uuid":"96D4232E-4D24-46EB-8CC9-215C0EE20EEE"
         },
         {
-            "cssPosition":"100,-1,-1,65,140,30",
+            "cssPosition":"101,-1,-1,152,202,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"65",
+                    "left":"152",
                     "right":"-1",
-                    "top":"100",
-                    "width":"140"
+                    "top":"101",
+                    "width":"202"
                 },
                 "dataProviderID":"country"
             },
@@ -119,21 +125,21 @@
             "uuid":"AA667F23-97DE-4781-ABBD-EAFCED85CE28"
         },
         {
-            "height":480,
+            "height":286,
             "partType":5,
             "typeid":19,
             "uuid":"CBD95516-CBA9-4B9A-B415-331CA6F2E2FE"
         },
         {
-            "cssPosition":"12,-1,-1,52,80,30",
+            "cssPosition":"43,-1,-1,66,101,30",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
                     "height":"30",
-                    "left":"52",
+                    "left":"66",
                     "right":"-1",
-                    "top":"12",
-                    "width":"80"
+                    "top":"43",
+                    "width":"101"
                 },
                 "text":"Name"
             },
@@ -145,7 +151,9 @@
     ],
     "name":"teams_form",
     "navigatorID":"-1",
+    "onHideMethodID":"208582F0-5A0A-420F-BC79-1BAF7DCFB61C",
     "showInMenu":true,
+    "size":"600,286",
     "typeid":3,
     "uuid":"70594671-C86F-4A01-A98C-6AD0D4430962"
 }
