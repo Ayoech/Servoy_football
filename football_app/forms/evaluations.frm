@@ -76,8 +76,8 @@
                     "top":"118",
                     "width":"977"
                 },
-                "onCellClick":"A7BE817C-412B-4B68-9492-0EC6E034FF08",
-                "onCellEditingStopped":"64C74F5F-5CF0-4EE8-8984-A9DD55F80AC6"
+                "onCellClick":"6ADE51C7-6793-42A2-8C9C-DB420BFCF19A",
+                "onCellEditingStopped":"7D849F38-E410-48F6-887F-55C6FDBEF7C3"
             },
             "name":"datagrid_1",
             "typeName":"aggrid-groupingtable",
@@ -96,7 +96,7 @@
                     "width":"838"
                 },
                 "dataProvider":"scopes.GlobalVariables.searchText",
-                "onAction":null,
+                "onAction":"0B02A328-6DB6-4016-B951-305286E25264",
                 "placeholderText":"Search"
             },
             "name":"inputgroup_2",

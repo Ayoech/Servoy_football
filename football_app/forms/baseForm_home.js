@@ -29,10 +29,10 @@ function onCellClick(foundsetindex, columnindex, record, event, columnid) {
  * @properties={typeid:24,uuid:"0B02A328-6DB6-4016-B951-305286E25264"}
  */
 function onSearch(oldValue, newValue, event) {
-    var searchTerm = scopes.GlobalVariables.searchText;
+    var searchText= scopes.GlobalVariables.searchText;
     var fs = foundset;
 
-    if (!searchTerm) {
+    if (!searchText) {
         fs.loadAllRecords();
         return true;
     }
@@ -56,15 +56,16 @@ function onSearch(oldValue, newValue, event) {
     var q = fs.getQuery();
     q.where.clear();
 
-    var orGroup = q.where.or();
+    var orGroup = q.or();
     for (var i = 0; i < columnsToSearch.length; i++) {
-        orGroup.add(q.columns[columnsToSearch[i]].ilike("%" + searchTerm + "%"));
+        orGroup.add(q.columns[columnsToSearch[i]].ilike("%" + searchText + "%"));
     }
+    q.where.add(orGroup);
 
     fs.loadRecords(q);
 
     if (fs.getSize() === 0) {
-        plugins.dialogs.showInfoDialog('Info', 'No records found matching "' + searchTerm + '"');
+        plugins.dialogs.showInfoDialog('Info', 'No records found matching "' + searchText + '"');
         fs.loadAllRecords();
     }
 
